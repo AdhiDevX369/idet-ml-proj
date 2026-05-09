@@ -1,5 +1,9 @@
 # Diamond - Price - Prediction
 
+## Project Owner
+
+Adithya Bandara under IDET
+
 ## About The Project
 
 The Diamond Price Prediction project is an end-to-end machine learning initiative designed to forecast the prices of diamonds. Diamonds are highly valuable gemstones, and their prices can vary significantly based on various factors. This project aims to leverage machine learning techniques to provide accurate predictions of diamond prices, thereby offering valuable insights to both buyers and sellers in the diamond market.
@@ -53,9 +57,9 @@ Follow these steps to install and set up the project directly from the GitHub re
 1. **Clone the Repository**
    - Open your terminal or command prompt.
    - Navigate to the directory where you want to install the project.
-   - Run the following command to clone the GitHub repository:
+    - Run the following command to clone the GitHub repository:
      ```
-     git clone hhttps://github.com/AdhiDevX369/solid-train.git
+       git clone https://github.com/AdhiDevX369/solid-train.git
      ```
 
 2. **Create a Virtual Environment** (Optional but recommended)
@@ -160,8 +164,8 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 ## Contact
 
-Adithya Bandara - [@adithyabandara@69gmail.com](adithyabandara69@gmail.com)
-@website - [adithyabandara.com](https://adithyabandara.com/)
+Adithya Bandara - [adithyabandara69@gmail.com](mailto:adithyabandara69@gmail.com)
+Website - [adithyabandara.com](https://adithyabandara.com/)
 
 
 ## Acknowledgements
