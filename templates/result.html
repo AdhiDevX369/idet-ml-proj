@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <link rel="stylesheet" type="text/css" href="{{url_for('static', filename='style.css')}}">
+        <title>Prediction Result</title>
+    </head>
+    <body>
+        <div class="page">
+            <div class="brand">
+                <h1>Diamond Price Prediction</h1>
+                <p class="muted">Result</p>
+            </div>
+
+            <div class="card result-card">
+                <div>
+                    <div class="muted">Estimated price</div>
+                    <div class="result-value">₹ {{final_result}}</div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
